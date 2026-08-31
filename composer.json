@@ -1,0 +1,19 @@
+{
+    "name": "cisse/exo4_php_heritage",
+    "autoload": {
+        "psr-4": {
+            "App\\Core\\": "src/Core",
+            "App\\Model\\": "src/Repositorie",
+            "App\\HTTP\\": "src/Controller",
+            "App\\Service\\": "src/Service",
+            "App\\Entity\\": "src/Entity"
+        }
+    },
+    "authors": [
+        {
+            "name": "khoudia03",
+            "email": "cissemamy21@gmail.com"
+        }
+    ],
+    "require": {}
+}
