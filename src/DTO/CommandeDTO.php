@@ -2,10 +2,10 @@
 
 namespace App\DTO;
 
-class CommandeDTO
+readonly class CommandeDTO
 {
     public function __construct(
-        public readonly float $prix_final,
-        public readonly bool $reduction_appliquee 
+        public float $prix_final,
+        public  bool $reduction_appliquee 
     ){}
 }

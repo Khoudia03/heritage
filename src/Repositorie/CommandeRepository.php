@@ -3,11 +3,21 @@
 namespace App\Model;
 
 use App\DTO\CommandeDTO as CDTO;
+use App\Entity\Commande as C;
 use App\Core\Database as DB;
 
 class CommandeRepository extends DB
 {
-    public function saveCommande(CDTO $dto): int
+
+    private static ?self $instance = null;
+    public static function getInstance(): self
+    {
+        if (self::$instance === null) {
+            self::$instance = new self();
+        }
+        return self::$instance;
+    }
+    public function saveCommande(C $commande): int
     {
         $sql = "INSERT INTO commandes(
                     prix_final,
@@ -20,10 +30,10 @@ class CommandeRepository extends DB
                 RETURNING id";
 
         $commande = $this->executeQuery($sql, [
-            'prix_final' => $dto->prix_final,
-            'reduction_appliquee' => $dto->reduction_appliquee
+            'prix_final' => $commande->getPrixFinal(),
+            'reduction_appliquee' => $commande->getReductionAppliquee()
         ]);
 
-        return (int) $commande->id;
+        return (int) $commande->getId();
     }
 }

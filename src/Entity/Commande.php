@@ -2,9 +2,9 @@
 
 namespace App\Entity;
 
-use App\Core\AbstractEntity as AE;
+use App\Core\AbstractEntity;
 
-class Commande extends AE
+class Commande extends AbstractEntity
 {
     public function __construct(
         private float $prix_final,
