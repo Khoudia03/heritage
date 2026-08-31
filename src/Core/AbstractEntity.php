@@ -7,12 +7,12 @@ abstract class AbstractEntity
     private ?int $id;
     private \DateTime $date_creation;
 
-    public function __construct(\DateTime $date_creation, ?int $id = null)
+    public function __construct(?int $id = null, \DateTime $date_creation)
     {
         $this->date_creation = $date_creation;
         $this->id = $id;
     }
-    public function getId(): int
+    public function getId(): ?int
     {
         return $this->id;
     }

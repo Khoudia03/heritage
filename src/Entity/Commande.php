@@ -3,7 +3,6 @@
 namespace App\Entity;
 
 use App\Core\AbstractEntity as AE;
-use DateTime;
 
 class Commande extends AE
 {
@@ -11,11 +10,12 @@ class Commande extends AE
         private float $prix_final,
         private bool $reduction_appliquee,
         ?int $id = null,
-        ?DateTime $date_creation = null
+        ?\DateTime $date_creation = null
     ) {
         parent::__construct(
-            $date_creation ?? new DateTime(),
             $id = null,
+            $date_creation ?? new \DateTime(),
+            
         );
     }
 

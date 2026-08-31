@@ -13,6 +13,7 @@ class ComposerStaticInit0602e533e1811e202c19a2cc519919c1
             'App\\Model\\' => 10,
             'App\\HTTP\\' => 9,
             'App\\Entity\\' => 11,
+            'App\\DTO\\' => 8,
             'App\\Core\\' => 9,
         ),
     );
@@ -33,6 +34,10 @@ class ComposerStaticInit0602e533e1811e202c19a2cc519919c1
         'App\\Entity\\' => 
         array (
             0 => __DIR__ . '/../..' . '/src/Entity',
+        ),
+        'App\\DTO\\' => 
+        array (
+            0 => __DIR__ . '/../..' . '/src/DTO',
         ),
         'App\\Core\\' => 
         array (

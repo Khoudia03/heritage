@@ -10,5 +10,6 @@ return array(
     'App\\Model\\' => array($baseDir . '/src/Repositorie'),
     'App\\HTTP\\' => array($baseDir . '/src/Controller'),
     'App\\Entity\\' => array($baseDir . '/src/Entity'),
+    'App\\DTO\\' => array($baseDir . '/src/DTO'),
     'App\\Core\\' => array($baseDir . '/src/Core'),
 );

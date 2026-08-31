@@ -6,7 +6,8 @@
             "App\\Model\\": "src/Repositorie",
             "App\\HTTP\\": "src/Controller",
             "App\\Service\\": "src/Service",
-            "App\\Entity\\": "src/Entity"
+            "App\\Entity\\": "src/Entity",
+            "App\\DTO\\": "src/DTO"
         }
     },
     "authors": [
